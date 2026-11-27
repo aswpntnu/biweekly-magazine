@@ -10,6 +10,7 @@ const issues = defineCollection({
     title: z.string(),
     issue_number: z.string().optional(),
     publish_date: z.coerce.string().optional(),
+    updated_at: z.coerce.string().optional(),
     cover: z.string().optional(),
     pdf_url: z.string().optional(),
     description: z.string().optional(),
