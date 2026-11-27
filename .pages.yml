@@ -32,6 +32,13 @@ content:
         label: 出版日期
         type: date
 
+      - name: updated_at
+        label: 更新日期時間（排序依據）
+        type: date
+        options:
+          time: true
+          format: yyyy-MM-dd'T'HH:mm
+
       - name: cover
         label: 封面圖片
         type: image
