@@ -6,9 +6,12 @@ const allIssues = await getCollection('issues');
 
 const issues = allIssues
   .filter((issue) => issue.data.published)
-  .sort((a, b) =>
-    (b.data.publish_date || '').localeCompare(a.data.publish_date || '')
-  );
+  .sort((a, b) => {
+    const updated = (b.data.updated_at || '').localeCompare(a.data.updated_at || '');
+    if (updated !== 0) return updated;
+    const published = (b.data.publish_date || '').localeCompare(a.data.publish_date || '');
+    return published || a.id.localeCompare(b.id);
+  });
 
 const latestIssues = issues.slice(0, 3);
 ---
