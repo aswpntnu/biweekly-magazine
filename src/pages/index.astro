@@ -366,13 +366,30 @@ const latestIssues = issues.slice(0, 3);
         padding: 48px 20px;
       }
 
+      /* 手機版：最新文章改為橫向滑動，避免頁面過長 */
       .issue-list {
-        grid-template-columns: 1fr;
-        gap: 22px;
+        display: flex;
+        gap: 16px;
+        overflow-x: auto;
+        overflow-y: hidden;
+        padding: 4px 20px 18px;
+        margin-left: -20px;
+        margin-right: -20px;
+        scroll-snap-type: x mandatory;
+        scroll-padding-left: 20px;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+
+      .issue-list::-webkit-scrollbar {
+        display: none;
       }
 
       .issue-card {
+        flex: 0 0 86%;
+        max-width: 360px;
         padding: 16px;
+        scroll-snap-align: start;
       }
 
       .issue-card img {
