@@ -1,12 +1,10 @@
 ---
-title: 《適界PLUS＋》第一卷第二期｜Vol. 01, Issue 02
+title: 《適界PLUS＋》第一卷第二期｜不只是調整，更是創造參與的可能
 issue_number: 第一卷第二期（Vol. 01, Issue 02）
 publish_date: 2026-11-15
 cover: /images/plusyuan-02-cover.jpg
 pdf_url: /images/%E3%80%8A%E9%81%A9%E7%95%8CPLUS%E3%80%8BVOL%2001%20ISSUE%2002%E4%B8%8D%E5%8F%AA%E6%98%AF%E8%AA%BF%E6%95%B4%EF%BC%8C%E6%9B%B4%E6%98%AF%E5%89%B5%E9%80%A0%E5%8F%83%E8%88%87%E7%9A%84%E5%8F%AF%E8%83%BD.pdf
 description: |-
-  2026年11月15日 · 第一卷第二期（Vol. 01, Issue 02）
-
   《適界PLUS＋》第一卷第二期｜Vol. 01, Issue 02
   發行單位｜國立臺灣師範大學體育研究與發展中心
   計畫名稱｜115年至116年運動部適應運動國際專業培力計畫
@@ -21,6 +19,7 @@ description: |-
   - 從活動調整到課程設計，認識適應運動中的挑戰與參與
   - 從研究證據到參與者經驗，重新思考有意義的運動參與
   - 國際運動物理治療與科學研討會：帕拉運動專題
+updated_at: 2026-11-28T02:46
 published: true
 ---
 1. KNOW+ 研究解碼
