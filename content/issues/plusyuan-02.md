@@ -2,7 +2,7 @@ title: 《適界PLUS＋》第一卷第二期｜不只是調整，更是創造參
 issue_number: 第一卷第二期（Vol. 01, Issue 02）
 publish_date: 2026-11-01
 cover: /images/plusyuan-02-cover.jpg
-pdf_url: /images/PLUS.VOL.01.ISSUE.02.pdf
+pdf_url: /images/%E3%80%8A%E9%81%A9%E7%95%8CPLUS%E3%80%8BVOL%2001%20ISSUE%2002%E4%B8%8D%E5%8F%AA%E6%98%AF%E8%AA%BF%E6%95%B4%EF%BC%8C%E6%9B%B4%E6%98%AF%E5%89%B5%E9%80%A0%E5%8F%83%E8%88%87%E7%9A%84%E5%8F%AF%E8%83%BD.pdf
 description: |-
   《適界PLUS＋》第一卷第二期｜Vol. 01, Issue 02
   發行單位｜國立臺灣師範大學體育研究與發展中心
