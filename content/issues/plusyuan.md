@@ -1,5 +1,5 @@
 ---
-title: 《適界PLUS＋》第一卷第一期｜認識適應運動，從改變視角開始：從專業名詞到帕拉運動教育，重新理解運動的多元可能
+title: 《適界PLUS＋》第一卷第一期｜認識適應運動，從改變視角開始
 issue_number: 第一卷第一期（Vol. 01, Issue 01）
 publish_date: 2026-11-01
 cover: /images/封面.jpg
