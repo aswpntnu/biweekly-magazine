@@ -9,7 +9,7 @@ const issues = allIssues
   .sort((a, b) => {
     // 優先依卷期編號排序，確保第三期永遠排在第二期之前
     const getIssueNumber = (issue) => {
-      const match = (issue.data.issue_number || issue.data.title || '').match(/Issue\\s*(\\d+)/i);
+      const match = (issue.data.issue_number || issue.data.title || '').match(/Issue\s*(\d+)/i);
       return match ? Number(match[1]) : 0;
     };
     const issueOrder = getIssueNumber(b) - getIssueNumber(a);
