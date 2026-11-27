@@ -7,11 +7,13 @@ const allIssues = await getCollection('issues');
 const issues = allIssues
   .filter((issue) => issue.data.published)
   .sort((a, b) => {
-    const updated = (b.data.updated_at || '').localeCompare(a.data.updated_at || '');
-    if (updated !== 0) return updated;
     const published = (b.data.publish_date || '').localeCompare(a.data.publish_date || '');
-    return published || a.id.localeCompare(b.id);
+    if (published !== 0) return published;
+    const updated = (b.data.updated_at || '').localeCompare(a.data.updated_at || '');
+    return updated || a.id.localeCompare(b.id);
   });
+
+const issueNumbers = [...new Set(issues.map((issue) => issue.data.issue_number).filter(Boolean))];
 ---
 
 <html lang="zh-Hant">
@@ -109,6 +111,41 @@ const issues = allIssues
       margin: 12px 0 40px;
       font-size: 36px;
       color: #173653;
+    }
+
+    .issue-filters {
+      display: grid;
+      grid-template-columns: minmax(220px, 1fr) minmax(180px, 260px);
+      gap: 14px;
+      margin: -18px 0 28px;
+    }
+
+    .issue-filters input,
+    .issue-filters select {
+      width: 100%;
+      min-height: 48px;
+      padding: 11px 14px;
+      border: 1px solid #cbd8df;
+      border-radius: 10px;
+      background: #fff;
+      color: #173653;
+      font: inherit;
+    }
+
+    .issue-filters input:focus,
+    .issue-filters select:focus {
+      outline: 3px solid rgba(8, 127, 174, .16);
+      border-color: #087fae;
+    }
+
+    .filter-hint {
+      margin: -16px 0 24px;
+      color: #647786;
+      font-size: 14px;
+    }
+
+    .issue-card[hidden] {
+      display: none !important;
     }
 
     .issue-list {
@@ -263,6 +300,11 @@ const issues = allIssues
         margin-bottom: 30px;
       }
 
+      .issue-filters {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
       .issue-list {
         grid-template-columns: 1fr;
         gap: 22px;
@@ -311,9 +353,25 @@ const issues = allIssues
     <h1>歷期期刊</h1>
 
     {issues.length > 0 ? (
-      <div class="issue-list">
+      <>
+        <div class="issue-filters" role="search" aria-label="搜尋歷期期刊">
+          <input
+            id="issue-search"
+            type="search"
+            placeholder="搜尋期刊名稱或期數，例如：第三期"
+            aria-label="搜尋期刊名稱或期數"
+          />
+          <select id="issue-number-filter" aria-label="依期數篩選">
+            <option value="">所有期數</option>
+            {issueNumbers.map((number) => (
+              <option value={number}>{number}</option>
+            ))}
+          </select>
+        </div>
+        <p class="filter-hint">可輸入期刊名稱或期數搜尋，也可以直接選擇期數。</p>
+        <div class="issue-list" id="issue-list">
         {issues.map((issue) => (
-          <article class="issue-card">
+          <article class="issue-card" data-title={issue.data.title || ''} data-issue-number={issue.data.issue_number || ''}>
             <img
               src={issue.data.cover || "/images/封面.jpg"}
               alt={`${issue.data.title}封面`}
@@ -340,11 +398,42 @@ const issues = allIssues
             )}
           </article>
         ))}
-      </div>
+        </div>
+        <p id="no-issue-results" hidden>找不到符合條件的期刊，請調整搜尋內容。</p>
+      </>
     ) : (
       <p>目前還沒有已發布的期刊。</p>
     )}
   </main>
+
+  <script>
+    const searchInput = document.querySelector('#issue-search');
+    const issueNumberFilter = document.querySelector('#issue-number-filter');
+    const issueCards = [...document.querySelectorAll('.issue-card')];
+    const noResults = document.querySelector('#no-issue-results');
+
+    function filterIssues() {
+      const keyword = searchInput.value.trim().toLocaleLowerCase();
+      const selectedNumber = issueNumberFilter.value;
+      let visibleCount = 0;
+
+      issueCards.forEach((card) => {
+        const title = (card.dataset.title || '').toLocaleLowerCase();
+        const number = (card.dataset.issueNumber || '').toLocaleLowerCase();
+        const matchesKeyword = !keyword || title.includes(keyword) || number.includes(keyword);
+        const matchesNumber = !selectedNumber || card.dataset.issueNumber === selectedNumber;
+        const visible = matchesKeyword && matchesNumber;
+
+        card.hidden = !visible;
+        if (visible) visibleCount += 1;
+      });
+
+      noResults.hidden = visibleCount > 0;
+    }
+
+    searchInput?.addEventListener('input', filterIssues);
+    issueNumberFilter?.addEventListener('change', filterIssues);
+  </script>
 
   <footer>
     <div class="social-links">
