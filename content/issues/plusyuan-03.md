@@ -1,12 +1,10 @@
 ---
-title: 《適界PLUS＋》第一卷第三期｜Vol. 01, Issue 03
+title: 《適界PLUS＋》第一卷第三期｜從走進球場，到真正享受比賽
 issue_number: 第一卷第三期（Vol. 01, Issue 03）
 publish_date: 2026-11-27
 cover: /images/plusyuan-03-cover.jpg
 pdf_url: /images/%E3%80%8A%E9%81%A9%E7%95%8CPLUS%E3%80%8BVOL%2001%20ISSUE%2003%E5%BE%9E%E8%B5%B0%E9%80%B2%E7%90%83%E5%A0%B4%EF%BC%8C%E5%88%B0%E7%9C%9F%E6%AD%A3%E4%BA%AB%E5%8F%97%E6%AF%94%E8%B3%BD.pdf
 description: |-
-  2026年11月27日 · 第一卷第三期（Vol. 01, Issue 03）
-
   《適界PLUS＋》第一卷第三期｜Vol. 01, Issue 03
   發行單位｜國立臺灣師範大學體育研究與發展中心
   計畫名稱｜115年至116年運動部適應運動國際專業培力計畫
@@ -23,6 +21,7 @@ description: |-
   - 2026 FIFA 世界盃：口述影像、觸覺球場板與手語轉播
   - 東京聽奧：把聲音轉成文字與震動，讓應援成為看得見的動作
   - GO+ 機會快訊：2027 年帕拉運動醫學與運動科學研討會
+updated_at: 2026-11-28T02:46
 published: true
 ---
 本期以「從走進球場，到真正享受比賽」為主題，從國際大型賽事的觀賽經驗出發，探討無障礙設施、感官友善服務與輔助科技如何讓不同需求的觀眾更自在地參與賽事。
