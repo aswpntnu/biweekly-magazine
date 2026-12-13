@@ -2,7 +2,7 @@
 title: 《適界PLUS＋》第二卷第一期｜融合運動的多元路徑
 issue_number: 第二卷第一期（Vol. 02, Issue 01）
 publish_date: 2026-12-13
-cover: /images/plusyuan-04-cover.jpg
+cover: /images/plusyuan-04-cover.jpg.jpg
 pdf_url: /images/%E3%80%8A%E9%81%A9%E7%95%8CPLUS%20%E3%80%8BVOL%2002%20ISSUE%2001%E8%9E%8D%E5%90%88%E9%81%8B%E5%8B%95%E7%9A%84%E5%A4%9A%E5%85%83%E8%B7%AF%E5%BE%91.pdf
 description: |-
   《適界PLUS＋》第二卷第一期｜Vol. 02, Issue 01
